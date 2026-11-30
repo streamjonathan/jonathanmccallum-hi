@@ -16,6 +16,7 @@ shareImage: /images/davinci-learning/still-3800.jpg
 यह रहा एक वीडियो जो मैंने खुद काटा है — सिर्फ़ theory से नहीं, करके सीख रहा हूँ।
 
 <div class="video-narrow">
+
 [Watch it here](https://www.youtube.com/watch?v=o19eokf2aUg)
 </div>
 
