@@ -29,8 +29,8 @@ description: "यीशु ने कहा, 'जाओ! जैसा तुम�
 
 और पढ़िए:
 
+- [सूबेदार का सेवक: सिर्फ़ एक शब्द कह दीजिए — Matthew 8:5-13](https://jonathanmccallum-hi.pages.dev/2026/11/24/the-centurions-servant/)
 - [कनानी औरत: कुत्ते भी चूर-चूर खाते हैं](https://jonathanmccallum-hi.pages.dev/2026/11/24/the-canaanite-woman/)
 - [सेवक राजा — उसने उनके पाँव धोए](https://jonathanmccallum-hi.pages.dev/2026/11/24/the-servant-king/)
 - [निर्दयी सेवक: बहुत माफ़ी मिली, थोड़ी दी](https://jonathanmccallum-hi.pages.dev/2026/11/24/the-unforgiving-servant/)
 - [छत से उतारा गया लकवे का मरीज़: उन्होंने उसे नीचे उतारा](https://jonathanmccallum-hi.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
-- [कोढ़ी ठीक हुआ: मैं चाहता हूँ](https://jonathanmccallum-hi.pages.dev/2026/11/24/the-leper-healed/)
